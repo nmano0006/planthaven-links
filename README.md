@@ -2,9 +2,10 @@
 
 # 🌱 PlantHaven
 
-**Your personal plant-care companion — identify, track, and care for your plants.**
+**Identify, track, and care for your plants — with reminders and a built-in plant database.**
 
-[![Download on the App Store](https://img.shields.io/badge/Download-App%20Store-0D96F6?logo=apple&logoColor=white)](https://apps.apple.com/app/planthaven/id6760627950](https://apps.apple.com/app/planthaven/id6760627950)
+[![Download on the App Store](https://img.shields.io/badge/Download-App%20Store-0D96F6?logo=apple&logoColor=white)](https://apps.apple.com/app/id6760627950)
+[![Platform](https://img.shields.io/badge/platform-iOS-black?logo=apple)](https://luminadevapps.com)
 [![Website](https://img.shields.io/badge/website-luminadevapps.com-1575F9)](https://luminadevapps.com)
 
 Made by [**Lumina Dev Apps**](https://luminadevapps.com) · Oshawa, Ontario, Canada
@@ -15,11 +16,18 @@ Made by [**Lumina Dev Apps**](https://luminadevapps.com) · Oshawa, Ontario, Can
 
 ## Overview
 
-Your personal plant-care companion — identify, track, and care for your plants.
+Identify, track, and care for your plants — with reminders and a built-in plant database.
+
+## ✨ Features
+
+- Plant identification
+- Care & watering reminders
+- Growth tracking
+- Plant database
 
 ## 📲 Download
 
-[Download on the App Store](https://apps.apple.com/app/planthaven/id6760627950](https://apps.apple.com/app/planthaven/id6760627950) — per-country links below.
+[Download on the App Store](https://apps.apple.com/app/id6760627950) — per-country links below.
 
 ## 💬 Support
 
